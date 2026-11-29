@@ -1,15 +1,16 @@
-# DNA-Sequence-Analysis
-## Python Description
-Basic DNA sequence analysis using python
+dna = "ATGCGATCGATCGATG"
 
-## Objectives
--Calculate DNA sequence length.
--count A, T, G, C nucleotides.
--calculate GC content.
+print("DNA sequence:", dna)
 
-## Tools Used
--Python
--Github
+print("Sequence Length:", len(dna))
 
-## Applications
-This project is useful for learning basic Bioinformatics Concepts.
+print("A:", dna.count("A"))
+print("T:", dna.count("T"))
+print("G:", dna.count("G"))
+print("c:", dna.count("C"))
+
+gc = ((dna.count("G")+
+       dna.count("C"))/ len(dna)) * 100
+
+print("GC content:",gc, "%")
+
