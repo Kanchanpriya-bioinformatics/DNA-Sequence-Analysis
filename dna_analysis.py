@@ -1,14 +1,15 @@
-dna = "ATGCGATCGATCGATC"
+dna = "ATGCGATCGATCGATG"
 
-Print("DNA sequence:", dna)
+print("DNA sequence:", dna)
 
-Print("sequence Length:", len(dna))
+print("Sequence Length:", len(dna))
 
-Print("A:", dna. count("A"))
-Print("T:", dna. count("T"))
-Print("G:", dna. count("G"))
+print("A:", dna.count("A"))
+print("T:", dna.count("T"))
+print("G:", dna.count("G"))
+print("c:", dna.count("C"))
 
-gc = ((dna.count("G") +
-dna.count("C")) /len(dna)) + 100
+gc = ((dna.count("G")+
+       dna.count("C"))/ len(dna)) * 100
 
-print("GC content:", gc, "%")
+print("GC content:",gc, "%")
