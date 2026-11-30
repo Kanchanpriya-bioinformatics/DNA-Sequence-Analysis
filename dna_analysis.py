@@ -13,3 +13,10 @@ gc = ((dna.count("G")+
        dna.count("C"))/ len(dna)) * 100
 
 print("GC content:",gc, "%")
+
+print("Nucleotide percentage:")
+
+for base in "ATGC":
+       percentage = (dna.count(base) / len(dna)) * 100
+       print(base, ":", round(percentage, 2), "%")
+
